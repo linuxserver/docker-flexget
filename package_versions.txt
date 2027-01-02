@@ -69,8 +69,8 @@ block-padding                    0.3.3                                          
 boost1.84-python3                1.84.0-r6                                                apk                          
 boost1.84-system                 1.84.0-r6                                                apk                          
 borrow-or-share                  0.2.4                                                    rust-crate  (+1 duplicate)   
-boto3                            1.43.118                                                 python                       
-botocore                         1.43.118                                                 python                       
+boto3                            1.45.0                                                   python                       
+botocore                         1.45.0                                                   python                       
 boxcar                           0.2.14                                                   rust-crate  (+1 duplicate)   
 brotli                           1.2.1                                                    python                       
 brotli-libs                      1.2.1-r0                                                 apk                          
@@ -184,7 +184,7 @@ flask-cors                       6.0.5                                          
 flask-login                      0.6.3                                                    python                       
 flask-restx                      1.3.2                                                    python                       
 flate2                           1.1.9                                                    rust-crate  (+1 duplicate)   
-flexget                          3.25.1                                                   python                       
+flexget                          3.25.2                                                   python                       
 float-cmp                        0.10.0                                                   rust-crate  (+1 duplicate)   
 fluent-uri                       0.4.1                                                    rust-crate  (+1 duplicate)   
 fnv                              1.0.7                                                    rust-crate  (+1 duplicate)   
@@ -214,7 +214,7 @@ glob                             0.3.4                                          
 globset                          0.4.19                                                   rust-crate  (+1 duplicate)   
 globwalk                         0.9.1                                                    rust-crate  (+1 duplicate)   
 goblin                           0.10.7                                                   rust-crate  (+1 duplicate)   
-guessit                          4.2.1                                                    python                       
+guessit                          4.5.5                                                    python                       
 gui                              UNKNOWN                                                  binary                       
 gui-32                           UNKNOWN                                                  binary                       
 gui-64                           UNKNOWN                                                  binary                       
@@ -325,7 +325,7 @@ linux-raw-sys                    0.12.1                                         
 litemap                          0.8.1                                                    rust-crate  (+1 duplicate)   
 lock_api                         0.4.14                                                   rust-crate  (+1 duplicate)   
 log                              0.4.29                                                   rust-crate  (+1 duplicate)   
-loguru                           0.7.3                                                    python                       
+loguru                           0.8.0                                                    python                       
 lru-slab                         0.1.2                                                    rust-crate  (+1 duplicate)   
 mailparse                        0.16.1                                                   rust-crate  (+1 duplicate)   
 markdown-it-py                   4.2.0                                                    python                       
@@ -437,7 +437,7 @@ pyparsing                        3.3.3                                          
 pyrss2gen                        1.1                                                      python                       
 pysftp                           0.2.9                                                    python                       
 pysubs2                          1.9.0                                                    python                       
-python-dateutil                  2.9.0.post0                                              python                       
+python-dateutil                  4.0.0                                                    python                       
 python-socks                     3.1.1                                                    python                       
 python-telegram-bot              22.8                                                     python                       
 python3                          3.14.11-r0                                               apk                          
@@ -468,7 +468,7 @@ rarfile                          4.5                                            
 rayon                            1.12.0                                                   rust-crate  (+1 duplicate)   
 rayon-core                       1.13.0                                                   rust-crate  (+1 duplicate)   
 readline                         8.3.3-r1                                                 apk                          
-rebulk                           6.0.1                                                    python                       
+rebulk                           6.0.4                                                    python                       
 ref-cast                         1.0.26                                                   rust-crate  (+1 duplicate)   
 referencing                      0.37.0                                                   python                       
 reflink-copy                     0.1.30                                                   rust-crate  (+1 duplicate)   
@@ -549,7 +549,7 @@ smallvec                         1.15.2                                         
 smawk                            0.3.2                                                    rust-crate  (+1 duplicate)   
 socket2                          0.6.3                                                    rust-crate  (+1 duplicate)   
 socksio                          1.0.0                                                    python                       
-soupsieve                        4.1.3                                                    python                       
+soupsieve                        4.1.5                                                    python                       
 spdx                             0.13.4                                                   rust-crate  (+1 duplicate)   
 spin                             0.9.8                                                    rust-crate  (+1 duplicate)   
 spki                             0.7.3                                                    rust-crate  (+1 duplicate)   
